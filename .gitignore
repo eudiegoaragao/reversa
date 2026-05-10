@@ -7,3 +7,11 @@ site/
 .npm-cache/
 .tmp-mkdocs-site/
 specs/
+
+# Spreadsheet Translator (entrada/saída)
+spreadsheets/
+_reversa_xls/
+
+# Agents locais e configs (exceto skill reversa-xls)
+.agents/
+.reversa/
